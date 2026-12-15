@@ -7,7 +7,9 @@ def secondlargest(nums):
             first, second = n, first
         elif n != first and n > second:
             second = n 
-    return second 
 
-print(secondlargest([10, 20, 4, 45, 99]))
-
+    return  None if second == float("-inf") else second
+        
+print(secondlargest([10, 10, 10, 10, 10, 10]))
+print(secondlargest([10, 10, 10, 10, 9, 9]))
+print(secondlargest([10, 34, 10, 43, 22, 10]))
